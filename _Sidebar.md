@@ -12,7 +12,7 @@
     - [[Stats]]
  - **Erlang:**
     - [[Delete Key Reduce Phase|Delete-Keys]]
-    - [[Luwak Files|Luwak_MR]]
+    - [[Luwak Files|Luwak-MR]]
     - [[Return Bucket/Key Pairs|Get-Keys]]
     - [[Save the Result of a Map to a Riak Bucket/Key|Save-Reduce]]
 
